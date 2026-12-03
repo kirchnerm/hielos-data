@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="de" class="">
+<head>
+    <meta charset="UTF-8">
+    <title>Eislaufen - Eissporthalle Frankfurt am Main</title>
+    <meta name="description" content="Die Eissporthalle Frankfurt bietet Eislaufspaß für die ganze Familie. Ob entspanntes Eislaufen oder Training: hier kommen alle auf ihre Kosten. Ob als Eis-Neuling oder Profi — die Eissporthalle hat viel zu bieten.">
+    <meta name="keywords" content="Saison- & Öffungszeiten, Preise & Tickets, Geöffnete Eisflächen, Schlittschuhverleih, Eislaufkurse">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon-16x16.ico">
+
+    <link rel="apple-touch-icon" href="/favicon-16x16.png" >
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+
+    <link href="https://www.eissporthalle-ffm.de/assets/css/swiper-bundle.min.css" rel="stylesheet">    <link href="https://www.eissporthalle-ffm.de/assets/css/styles.css" rel="stylesheet"></head>
+<body class="font text-white mt-32 lg:mt-60  eislaufen"><div id="bglinien"></div>
+
+    <header class="fixed w-full top-0 left-0 bg-white px-3 z-200 backdrop-filter backdrop-blur-2xl" aria-label="Kopfbereich mit Hauptnavigation, Logo, Kontrasteinstellung, Sprachwechsel, Suche">
+        <div class="container w-full max-w-9xl grid grid-cols-12  h-28  text-black transition-all duration-300 " x-data="{atTop: false, open:'', mobileOpen:false}" :class="{ 'lg:h-32': atTop, 'lg:h-56': !atTop }" @scroll.window="atTop = (window.pageYOffset < 150) ? false: true">
+            <div class="col-span-6 lg:col-span-4 flex" :class="{ 'lg:h-32': atTop }" >
+                <a href="https://www.eissporthalle-ffm.de/de" class="inline-block self-center bg-white"><img src="/assets/images/ESH-FFM-Logo_RGB.svg" class="max-h-[62px] lg:max-h-[102px] h-full self-center transition-all duration-200" :class="{ '!max-h-[72px] ': atTop }"  alt="Logo Eissporthalle Frankfurt am Main" aria-label="Logo Eissporthalle Frankfurt am Main"></a>
+            </div>
+            <nav class="col-span-6 lg:hidden flex justify-end items-center pr-3 xs:pr-5" :class="{ 'lg:h-32 ': atTop }" x-on:keydown.escape="mobileOpen = false" aria-label="Navigation für mobile Endgeräte"  >
+              <ul class="flex ml-6 xl:ml-10 max-w-fit bg-white">
+                <li class="self-center mr-3.5 block"><a href="https://www.eissporthalle-ffm.de/de/eislaufen?highcontrast=1" aria-label="Hoher Kontrast" aria-label="Hoher Kontrast"><img src="/assets/images/icon-contrast-low-000000.svg" width="20" height="20" alt="Icon Hoher Kontrast"></a></li>
+	              		              <li class="mr-3.5 block self-center"><a href="https://www.eissporthalle-ffm.de/de/einfache-sprache" aria-label="leichte Sprache"><img src="/assets/images/icon-leichte-sprache-ffffff.svg" width="25" height="25" alt="Icon leichte Sprache"></a></li>
+	              
+              <li><a href="#" @click.prevent="mobileOpen = ! mobileOpen" :aria-expanded="mobileOpen" aria-label="Navigationsmenü öffnen/schließen">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 "  :class="{'block' : mobileOpen == false, 'hidden' : mobileOpen == true }" >
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                    <svg class="w-8 h-8 hidden" :class="{'block' : mobileOpen == true, 'hidden' : mobileOpen == false }" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12.002 2.005c5.518 0 9.998 4.48 9.998 9.997 0 5.518-4.48 9.998-9.998 9.998-5.517 0-9.997-4.48-9.997-9.998 0-5.517 4.48-9.997 9.997-9.997zm0 1.5c-4.69 0-8.497 3.807-8.497 8.497s3.807 8.498 8.497 8.498 8.498-3.808 8.498-8.498-3.808-8.497-8.498-8.497zm0 7.425 2.717-2.718c.146-.146.339-.219.531-.219.404 0 .75.325.75.75 0 .193-.073.384-.219.531l-2.717 2.717 2.727 2.728c.147.147.22.339.22.531 0 .427-.349.75-.75.75-.192 0-.384-.073-.53-.219l-2.729-2.728-2.728 2.728c-.146.146-.338.219-.53.219-.401 0-.751-.323-.751-.75 0-.192.073-.384.22-.531l2.728-2.728-2.722-2.722c-.146-.147-.219-.338-.219-.531 0-.425.346-.749.75-.749.192 0 .385.073.531.219z" fill-rule="nonzero"/></svg>
+                </a></li>
+              </ul>
+                <div id="mobelinav" class="hidden overflow-auto fixed top-[111px] left-0 2 w-full h-screen bg-white px-3 pt-6" :class="{'block' : mobileOpen == true, 'hidden' : mobileOpen == false }">
+                    <!-- mobile Navigation //-->
+                    <div class="pb-32">
+                      <div class="text-[22px] mb-4">
+	                      <a href="https://www.eissporthalle-ffm.de/de/eislaufen" class="text-[22px] text-eshBlau2 isActive" @click="open=''">DE</a> | <a href="https://www.eissporthalle-ffm.de/en/ice-skating" class="text-[22px]   hover:text-eshBlau2" @click="open=''">ENG</a>
+                                              </div>
+	                    <ul>
+                                  <li class="h3">
+            <div class="group xl:ml-12 mb-5" aria-label="Eislaufen mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/eislaufen" class="group-hover:text-eshBlau text-eshBlau isActive"   @keyup="open='eislaufen'"  >Eislaufen</a>
+                                        
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#saison+oeffungszeiten" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau">Saison- & Öffungszeiten</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#geoeffnete+eisflächen" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau">Geöffnete Eisflächen</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#preise+tickets" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau">Preise & Tickets</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#schlittschuhverleih" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau">Schlittschuhverleih</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#eislaufkurse" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau">Eislaufkurse</a></li>
+    	</ul>
+    
+    
+                            </div>
+        </li>
+            <li class="h3">
+            <div class="group xl:ml-12 mb-5" aria-label="Vereine mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/vereine" class="group-hover:text-eshGruen text-eshGruen isActive"   @keyup="open='vereine'"  >Vereine</a>
+                                        
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/vereine#amateursport" @click="mobileOpen=false " class="normal-case block p hover:text-eshGruen">Amateursport</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/vereine#profisport" @click="mobileOpen=false " class="normal-case block p hover:text-eshGruen">Profisport</a></li>
+    	</ul>
+    
+    
+                            </div>
+        </li>
+            <li class="h3">
+            <div class="group xl:ml-12 mb-5" aria-label="Location mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/location" class="group-hover:text-eshBlau2 text-eshBlau2 isActive"   @keyup="open='location'"  >Location</a>
+                                        
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#eissporthalle" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau2">Eissporthalle</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#eisflaechen" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau2">Eisflächen</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#webcams" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau2">Webcams</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#geschichte" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau2">Geschichte</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#wissenswertes" @click="mobileOpen=false " class="normal-case block p hover:text-eshBlau2">Wissenswertes</a></li>
+    	</ul>
+    
+    
+                            </div>
+        </li>
+            <li class="h3">
+            <div class="group xl:ml-12 mb-5" aria-label="Service mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/service" class="group-hover:text-eshGelb text-eshGelb isActive"   @keyup="open='service'"  >Service</a>
+                                        
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#schlittschuh" @click="mobileOpen=false " class="normal-case block p hover:text-eshGelb">Schlittschuh-Service</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#gastro" @click="mobileOpen=false " class="normal-case block p hover:text-eshGelb">Gastro</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#vermietung" @click="mobileOpen=false " class="normal-case block p hover:text-eshGelb">Vermietung</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#barrierefreiheit" @click="mobileOpen=false " class="normal-case block p hover:text-eshGelb">Barrierefreiheit</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#downloads" @click="mobileOpen=false " class="normal-case block p hover:text-eshGelb">Downloads</a></li>
+    	</ul>
+    
+    
+                            </div>
+        </li>
+    	                    </ul>
+                      <ul class="text-xl mb-4">
+	                      	                      <li><a href="https://www.eissporthalle-ffm.de/de/anfahrt-kontakt" class="block">Anfahrt & Kontakt</a></li>
+	                      <li><a href="https://www.eissporthalle-ffm.de/de/suche" class="block">Suchen</a></li>
+                      </ul>
+                      <ul class="text-xl mb-4">
+                        <li><a href="https://www.eissporthalle-ffm.de/de/impressum" class="block">Impressum</a></li>
+                        <li><a href="https://www.eissporthalle-ffm.de/de/datenschutz" class="block">Datenschutz</a></li>
+                        <li><a href="https://www.eissporthalle-ffm.de/de/sitemap" class="block">Sitemap</a></li>
+                      </ul>
+                      <div class="text-xl mb-4">
+                        <p><a href="tel:+496921239308" class="block underline">+49 (0)69 212 393 08</a></p>
+                        <p><p class="text-sm">(während der Kassenzeiten)</p>
+                        <p><a href="mailto:fm.eissporthalle-info@stadt-frankfurt.de" class="block underline">E-Mail senden</a></p>
+                      </div>
+                    </div>
+                </div>
+            </nav>
+
+            <nav class="hidden lg:flex col-span-7 lg:col-span-8 justify-end "   @click.outside="open = ''">
+                <div class=" flex justify-between self-center flex-col  w-full pl-2" aria-label="Kontrasteinstellung, Sprachwechsel, Suche">
+	                <ul class="flex justify-end w-full self-end transition-all duration-300"  :class="{ 'mb-[15px] mt-[20px]': atTop, ' mb-[30px] mt-[40px]': !atTop }"  >
+		                	                    <li class="self-center">
+		                    <a href="https://www.eissporthalle-ffm.de/de/anfahrt-kontakt" class="ml-8 xl:ml-16  xl:ml-16 font-medium hover:text-eshGruen2 text-[22px] " @click="open=''">Anfahrt & Kontakt</a>
+	                    </li>
+	                    <li class="self-center">
+		                    <div class="ml-8 xl:ml-16 font-medium text-[22px]">
+                            <a href="https://www.eissporthalle-ffm.de/de/eislaufen" class="text-[22px] text-eshBlau2 isActive" @click="open=''">DE</a> | <a href="https://www.eissporthalle-ffm.de/en/ice-skating" class="text-[22px]   hover:text-eshBlau2" @click="open=''">ENG</a>
+                        </div>
+	                    </li>
+                      <li class="self-center">
+	                        <ul class="flex ml-6 xl:ml-10 max-w-fit bg-white">
+	                          <li class="ml-5 self-center"><a href="https://www.eissporthalle-ffm.de/de/eislaufen?highcontrast=1" aria-label="Hoher Kontrast" aria-label="Hoher Kontrast"><img src="/assets/images/icon-contrast-low-000000.svg" width="29" height="29" alt="Icon Hoher Kontrast"></a></li>
+		                        			                        <li class="ml-5 self-center"><a href="https://www.eissporthalle-ffm.de/de/einfache-sprache" class="" aria-label="leichte Sprache"><img src="/assets/images/icon-leichte-sprache-ffffff.svg" width="34" height="34" alt="Icon leichte Sprache"></a></li>
+		                        		                        <li class="ml-5 self-center"><a href="https://www.eissporthalle-ffm.de/de/suche" class="" aria-label="Suchen"><img src="/assets/images/icon-search.svg" width="31" height="31" alt="Icon Suchen"></a></li>
+                        </ul>
+                      </li>
+                  </ul>
+                  <ul class="flex justify-between xl:justify-end" aria-label="Hauptnavigation">
+                                  <li class="h3">
+            <div class="group xl:ml-12 " aria-label="Eislaufen mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/eislaufen" class="group-hover:text-eshBlau text-eshBlau isActive"   @keyup="open='eislaufen'"  >Eislaufen</a>
+                                        
+        <div class="hidden group-hover:block absolute mt-3 z-50 w-auto " :class="{'block' : open == 'eislaufen', 'hidden' : open != 'eislaufen'}">
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#saison+oeffungszeiten" @click="open='' " class="normal-case block p hover:text-eshBlau">Saison- & Öffungszeiten</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#geoeffnete+eisflächen" @click="open='' " class="normal-case block p hover:text-eshBlau">Geöffnete Eisflächen</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#preise+tickets" @click="open='' " class="normal-case block p hover:text-eshBlau">Preise & Tickets</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#schlittschuhverleih" @click="open='' " class="normal-case block p hover:text-eshBlau">Schlittschuhverleih</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#eislaufkurse" @click="open='' " class="normal-case block p hover:text-eshBlau">Eislaufkurse</a></li>
+    	</ul>
+    
+        </div>
+    <div class="hidden group-hover:block bg-white pt-3 absolute w-full left-0 z-10 mt-1 h-60  " :class="{'block' : open == 'eislaufen', 'hidden' : open != 'eislaufen'}"><!-- //--></div>                        
+    
+                            </div>
+        </li>
+            <li class="h3">
+            <div class="group xl:ml-12 " aria-label="Vereine mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/vereine" class="group-hover:text-eshGruen "   @keyup="open='vereine'"  >Vereine</a>
+                                        
+        <div class="hidden group-hover:block absolute mt-3 z-50 w-auto " :class="{'block' : open == 'vereine', 'hidden' : open != 'vereine'}">
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/vereine#amateursport" @click="open='' " class="normal-case block p hover:text-eshGruen">Amateursport</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/vereine#profisport" @click="open='' " class="normal-case block p hover:text-eshGruen">Profisport</a></li>
+    	</ul>
+    
+        </div>
+    <div class="hidden group-hover:block bg-white pt-3 absolute w-full left-0 z-10 mt-1 h-60  " :class="{'block' : open == 'vereine', 'hidden' : open != 'vereine'}"><!-- //--></div>                        
+    
+                            </div>
+        </li>
+            <li class="h3">
+            <div class="group xl:ml-12 " aria-label="Location mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/location" class="group-hover:text-eshBlau2 "   @keyup="open='location'"  >Location</a>
+                                        
+        <div class="hidden group-hover:block absolute mt-3 z-50 w-auto " :class="{'block' : open == 'location', 'hidden' : open != 'location'}">
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#eissporthalle" @click="open='' " class="normal-case block p hover:text-eshBlau2">Eissporthalle</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#eisflaechen" @click="open='' " class="normal-case block p hover:text-eshBlau2">Eisflächen</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#webcams" @click="open='' " class="normal-case block p hover:text-eshBlau2">Webcams</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#geschichte" @click="open='' " class="normal-case block p hover:text-eshBlau2">Geschichte</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/location#wissenswertes" @click="open='' " class="normal-case block p hover:text-eshBlau2">Wissenswertes</a></li>
+    	</ul>
+    
+        </div>
+    <div class="hidden group-hover:block bg-white pt-3 absolute w-full left-0 z-10 mt-1 h-60  " :class="{'block' : open == 'location', 'hidden' : open != 'location'}"><!-- //--></div>                        
+    
+                            </div>
+        </li>
+            <li class="h3">
+            <div class="group xl:ml-12 " aria-label="Service mit Untermenü" >
+                <a href="https://www.eissporthalle-ffm.de/de/service" class="group-hover:text-eshGelb "   @keyup="open='service'"  >Service</a>
+                                        
+        <div class="hidden group-hover:block absolute mt-3 z-50 w-auto text-right whitespace-nowrap right-0 pr-3 3xl:text-left 3xl:white-space-normal 3xl:right-auto" :class="{'block' : open == 'service', 'hidden' : open != 'service'}">
+    
+	<ul>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#schlittschuh" @click="open='' " class="normal-case block p hover:text-eshGelb">Schlittschuh-Service</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#gastro" @click="open='' " class="normal-case block p hover:text-eshGelb">Gastro</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#vermietung" @click="open='' " class="normal-case block p hover:text-eshGelb">Vermietung</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#barrierefreiheit" @click="open='' " class="normal-case block p hover:text-eshGelb">Barrierefreiheit</a></li>
+       
+        <li><a href="https://www.eissporthalle-ffm.de/de/service#downloads" @click="open='' " class="normal-case block p hover:text-eshGelb">Downloads</a></li>
+    	</ul>
+    
+        </div>
+    <div class="hidden group-hover:block bg-white pt-3 absolute w-full left-0 z-10 mt-1 h-60  " :class="{'block' : open == 'service', 'hidden' : open != 'service'}"><!-- //--></div>                        
+    
+                            </div>
+        </li>
+                      </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+                        <div class="h-80  md:h-[500px] lg:h-[740px] w-full mb-12 md:mb-20">
+                <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/021a53dc69-1673621940/esh_header-slider_eislaufen_1920x740-x740.jpg" alt="Junger Eishockeyspieler auf dem Eis" title="" class="object-cover h-full w-full object-top" />
+            </div>
+                
+   
+
+
+
+
+<main>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 ">
+        
+    <div class="text-container text-white p-0  ohne ">
+        <h1>ALLE INFOS FÜR EINEN TAG AUF DEM EIS</h1>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-12  md:mb-20">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 ">
+        
+    <div class="text-container text-eshBlau p-5  bg-white ">
+        <p><span class="h4" data-writer-mark="size_h_4">Die Eissporthalle Frankfurt bietet Eislaufspaß für die ganze Familie. Ob entspanntes Eislaufen oder Training: hier kommen alle auf ihre Kosten. Ob als Eis-Neuling oder Profi — die Eissporthalle hat viel zu bieten.</span></p>    </div>
+        </div>
+
+                </div>
+
+            <div id="saison+oeffungszeiten" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-white p-0  ohne ">
+        <h2>ÖFFNUNGSZEITEN NACH JAHRESZEIT – Eislaufgäste genießen eine lange Saison</h2>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-eshBlau p-5  bg-white ">
+        <p><span class="h4" data-writer-mark="size_h_4">Unser Eislaufjahr unterteilt sich in vier Saisonzeiten in denen Öffnungszeiten und Angebote variieren. Die Saisonzeiten können sich witterungsbedingt ändern.&nbsp;</span></p>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 pt-[20px] pb-[9px]">
+	<table class="tableElement w-full text-left ">
+		<thead><tr><th><strong>Saison</strong></th><th><strong>Dauer</strong></th><th><strong>Öffnungszeiten</strong></th></tr></thead>		<tbody>
+					<tr>
+									<td style="width: 20%">Vor­saison</td>
+									<td style="width: 28%">29.08.2026 - 02.10.2026</td>
+									<td style="width: 52%">9 - 12 Uhr, 15 - 17:30 Uhr, 20 - 22:30 Uhr</td>
+							</tr>
+					<tr>
+									<td style="width: 20%">Zwischen­saison</td>
+									<td style="width: 28%">03.10.2026 - 30.10.2026</td>
+									<td style="width: 52%">Durchgängig von 9:00 bis 22:30 Uhr.</td>
+							</tr>
+					<tr>
+									<td style="width: 20%">Haupt­saison</td>
+									<td style="width: 28%">31.10.2026 - 14.03.2027</td>
+									<td style="width: 52%">Durchgängig von 9:00 bis 22:30 Uhr.</td>
+							</tr>
+					<tr>
+									<td style="width: 20%">Zwischen­saison</td>
+									<td style="width: 28%">15.03.2027 - 29.03.2027</td>
+									<td style="width: 52%">Durchgängig von 9:00 bis 22:30 Uhr.</td>
+							</tr>
+					<tr>
+									<td style="width: 20%">Nach­saison</td>
+									<td style="width: 28%">30.03.2027 - 11.04.2027</td>
+									<td style="width: 52%">9 - 12 Uhr, 15 - 17:30 Uhr, 20 - 22:30 Uhr</td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+
+    <div class="text-container text-eshBlau p-5  bg-white ">
+        <p>Nach den Laufzeiten müssen alle Besucher und Besucherinnen des öffentlichen Eislaufs die Eissporthalle verlassen.</p>    </div>
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        
+<a href="https://www.eissporthalle-ffm.de/de/anfahrt-kontakt" class="group arrow-link boxLinkContainer relative block nohover  bg-white my-0 bg-white"  >
+    <div class="text-container text-eshBlau p-5  bg-white ">
+        <h2><span class="h3" data-writer-mark="size_h_3">ANFAHRT</span></h2><p><figure><img alt="Illustration der Anfahrt" src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/ae75fbc1bb-1674744802/esh_anfahrt_klein_936x490_478x245px.svg" width="100%"></figure></p><p>&nbsp;</p><p>&nbsp;</p>    </div>
+    <div class="absolute bottom-5 right-5"><p class="arrow-intern arrow-right !underline hover:!no-underline  text-eshBlau font-medium"> Zur Übersicht</p></div>
+</a>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-12  md:mb-20">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-eshBlau p-5  bg-white ">
+        <h3>ÖFFNUNGSZEIT DER EISFLÄCHEN ÜBER DIE SAISON</h3>
+<p>Die zusammenhängenden Eisflächen haben unterschiedliche Öffnungszeiten über den Saisonverlauf.</p>
+<p>&nbsp;</p>    </div>
+    <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/3f57740a1b-1674718522/eisflaechen_deu_1060x353.png" alt="Grafik von den verschiedenen Eisflächen" title="" class="w-auto max-w-full mb-5" />
+
+    <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/9ea08fac0f-1674052588/02_eislaufen_halleinnen_1060x660px.jpg" alt="Foto Große Halle mit Eisläufern" title="" class="w-auto max-w-full mb-0" />
+
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        
+    <div class="text-container text-white p-5 mb-5 bg-eshBlau ">
+        <p>Bitte beachten Sie Folgendes:</p>
+<ul>
+<li>In der Hauptsaison stehen bis zu vier Eisflächen zur Verfügung.</li>
+<li>Ist in der Vor-, Zwischen- oder Nachsaison ausschließlich die kleine Halle geöffnet, wird nur die Hälfte des Eintrittspreises erhoben.</li>
+<li>Am 24. und 31. Dezember ist die Eissporthalle geschlossen.</li>
+<li>Am 25. Dezember und 1. Januar öffnet die Eissporthalle um 14:00 Uhr.</li>
+</ul>    </div>
+
+<a href="https://www.eissporthalle-ffm.de/de/service#barrierefreiheit" class="group arrow-link boxLinkContainer relative block   bg-white  bg-white"  >
+    <div class="text-container text-eshBlau p-5  bg-white ">
+        <h2><span class="h3" data-writer-mark="size_h_3">BARRIEREFREI AUFS EIS</span></h2><p><span class="h4" data-writer-mark="size_h_4">Die Eissporthalle verfügt über einen Aufzug, außerdem halten wir einen Eisgleiter bereit.</span></p><p><span class="h4" data-writer-mark="size_h_4">&nbsp;</span></p>    </div>
+    <div class="absolute bottom-5 right-5"><p class="arrow-intern arrow-right no-text font-medium"> </p></div>
+</a>
+        </div>
+
+                </div>
+
+            <div id="geoeffnete+eisflächen" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-white p-0 my-0  ">
+        <h2>GEÖFFNETE EISFLÄCHEN – WO KANN ICH WANN LAUFEN?</h2>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-eshBlau p-5 mb-5 bg-white ">
+        <p><span class="h4" data-writer-mark="size_h_4">Hier die Wochenübersicht, wann welche unserer Eisflächen für den Publikumsverkehr geöffnet sind.</span></p>    </div>
+<div class="text-container bg-white text-eshBlau my-0 p-5">
+    <div class="flex flex-nowrap mb-7">
+        <h3 class="h4 mb-0">Übersicht der Woche <span class="js-time-period">30.11.2026 bis 06.12.2026</span></h3>
+        <div class="flex ml-auto">
+                            <button class="backButton -mt-[2px] rounded-sm !bg-white w-10 h-10 block bg-center bg-no-repeat bg-[length:30px_30px] bg-[url('/assets/images/icons/pfeil_blau_links.svg')] hover:!bg-eshBlau hover:bg-[url('/assets/images/icons/pfeil_weiss_links.svg')]" aria-label="Vorheriger Laufplan"></button>
+                        <p class="h4 mx-2 md:mx-6 whitespace-nowrap">Woche <span class="js-week">49</span></p>
+                            <button class="forwardButton -mt-[2px] rounded-sm !bg-white w-10 h-10 block bg-center bg-no-repeat bg-[length:30px_30px] bg-[url('/assets/images/icons/pfeil_blau_rechts.svg')] hover:!bg-eshBlau hover:bg-[url('/assets/images/icons/pfeil_weiss_rechts.svg')]" aria-label="Nächster Laufplan"></button>
+                    </div>
+    </div>
+    
+    <div class="swiper swiperLaufplaene overflow-hidden">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="https://www.eissporthalle-ffm.de/media/site/e8ecfca73e-1792048500/30.11.2026-06.12.2026.svg" alt="" title="" class="w-auto max-w-full" /></div><div class="swiper-slide"><img src="https://www.eissporthalle-ffm.de/media/site/f156be59ed-1792048168/07.12.2026-13.12.2026.svg" alt="" title="" class="w-auto max-w-full" /></div><div class="swiper-slide"><img src="https://www.eissporthalle-ffm.de/media/site/9cb4dbe15b-1792048274/14.12.2026-20.12.2026.svg" alt="" title="" class="w-auto max-w-full" /></div><div class="swiper-slide"><img src="https://www.eissporthalle-ffm.de/media/site/bbe1f1f3a1-1792048398/21.12.2026-27.12.2026.svg" alt="" title="" class="w-auto max-w-full" /></div>        </div>
+    </div>
+    <div class="mt-10">
+        <p class="mb-5">Bitte beachten Sie: Die unten stehenden Laufpläne gelten unter Vorbehalt. Technisch und witterungsbedingte Änderungen sind jederzeit möglich. </p>
+    </div>
+    <div class="mt-10">
+        <h3 class="h4">Download Laufpläne:</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+            <p><a class="arrow-left arrow-download font-medium" href="https://www.eissporthalle-ffm.de/media/site/685b6cbff4-1792048510/30.11.2026-06.12.2026.pdf" download="30.11.2026-06.12.2026.pdf" title="">30.11.2026 bis 06.12.2026</a></p><p><a class="arrow-left arrow-download font-medium" href="https://www.eissporthalle-ffm.de/media/site/4e393e59bd-1792048177/07.12.2026-13.12.2026.pdf" download="07.12.2026-13.12.2026.pdf" title="">07.12.2026 bis 13.12.2026</a></p><p><a class="arrow-left arrow-download font-medium" href="https://www.eissporthalle-ffm.de/media/site/4c936c6b80-1792048292/14.12.2026-20.12.2026.pdf" download="14.12.2026-20.12.2026.pdf" title="">14.12.2026 bis 20.12.2026</a></p><p><a class="arrow-left arrow-download font-medium" href="https://www.eissporthalle-ffm.de/media/site/c6a3e05159-1792048409/21.12.2026-27.12.2026.pdf" download="21.12.2026-27.12.2026.pdf" title="">21.12.2026 bis 27.12.2026</a></p>        </div>
+    </div>
+</div>
+
+<!-- Initialize Swiper -->
+<script>
+    const laufplan = {"0" : { timeperiod: "30.11.2026 bis 06.12.2026",  week: "49" },"1" : { timeperiod: "07.12.2026 bis 13.12.2026",  week: "50" },"2" : { timeperiod: "14.12.2026 bis 20.12.2026",  week: "51" },"3" : { timeperiod: "21.12.2026 bis 27.12.2026",  week: "52" },};
+</script>
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        
+    <div class="text-container text-white p-5 mb-5 bg-eshBlau ">
+        <h3><span class="p" data-writer-mark="size_p">Wichtige Infos:</span></h3><ul><li><p>Alle blauen Felder im Plan stehen für öffentliche Eislaufzeiten.</p></li><li><p>Alle weißen Felder stehen für Training &amp; Veranstaltungen.</p></li><li><p>Weitere Informationen unter +49 (0)69 212 393 08.</p></li><li><p>Die Eisaufbereitungen werden je nach Bedarf durchgeführt.</p></li></ul>    </div>
+
+    <div class="text-container text-white p-5 my-0 bg-eshBlau ">
+        <h3>SO WIRD DIE EISFLÄCHE HERGESTELLT</h3><p><span class="h4" data-writer-mark="size_h_4">Zunächst besprühen wir den Beton weiß. Anschließend werden das Spielfeld sowie die Werbelogos mit Schablonen aufgemalt. Dann kühlen wir die Fläche bis ca. -6° C runter und tragen anschließend langsam Schicht für Schicht Wasser mit einem Schlauch auf, bis das Eis ca. 4 cm dick ist.</span></p>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-12  md:mb-20">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+            <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/d5b3d07c8f-1674116664/esh_uebersichtsplan_1060x760px.png" alt="Illustration der verschiedenen Eisflächen" title="" class="w-auto max-w-full mb-0" />
+
+
+    <div class="text-container text-eshBlau p-5 mb-5 bg-white ">
+        <p><a class="!no-underline"><figure class="icon-legende"><img alt="" src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/63307fb02b-1674120812/esh_uebersichtsplan_legende_1_36px.svg"></figure> Große Halle</a> &nbsp;&nbsp; <a class="!no-underline"><figure class="icon-legende"><img alt="" src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/031e7118c3-1674120812/esh_uebersichtsplan_legende_2_36px.svg"></figure> Kleine Halle</a> &nbsp; &nbsp;<a class="!no-underline"><figure class="icon-legende"><img alt="" src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/f11b5f501a-1674120812/esh_uebersichtsplan_legende_3_36px.svg"></figure> Außenring</a> <a class="!no-underline">&nbsp;&nbsp; <figure class="icon-legende"><img alt="" src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/f42d5775b6-1674120812/esh_uebersichtsplan_legende_4_36px.svg"></figure> Überdachte Außenfläche</a></p>    </div>
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        <div class="text-container bg-white p-5 mb-5">
+            <h2 class="text-eshBlau !leading-none h3 !uppercase !mb-4">DER BLICK VORAUS<br />
+IN UNSERE WEBCAMS</h2>
+        <p class="text-eshBlau mb-5">Bild wird alle 15 Minuten aktualisiert.<br />Mit F5 können Sie die Seite manuell aktualisieren.<br /></p>
+        <div class="">
+        <div class="mb-5">
+                        <img src="/webcam/images1.jpg" alt="zeigt aktuelle Innenaufnahme der großen Halle" title="" class="" />
+            <p class="mt-2"><a href="https://www.eissporthalle-ffm.de/de/location#grosse+halle" class="block text-eshBlau arrow-intern-right-inline !no-underline">Informationen große Halle</a></p>
+        </div>
+        <div class="">
+                        <img src="/webcam/images2.jpg" alt="zeigt aktuelle Außenaufnahme vom Außenring" title="" class="" />
+            <p class="mt-2"><a href="https://www.eissporthalle-ffm.de/de/location#aussenring" class="block text-eshBlau arrow-intern-right-inline !no-underline">Informationen Außenring</a></p>
+        </div>
+    </div>
+</div>        </div>
+
+                </div>
+
+            <div id="preise+tickets" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-white p-0 my-0  ">
+        <h2>PREISE &amp; TICKETS<br>– Was kostet der Spaß?</h2>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <p><span class="h4" data-writer-mark="size_h_4">Wir bieten verschiedene Tarife für die verschiedenen Eislaufsaisonzeiten, Alterskategorien und Gruppenbesuche an.</span></p>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 ">
+	<table class="tableElement w-full text-left ">
+		<thead><tr><th><strong></strong></th><th><strong>Vor-, Zwischen- & Nachsaison</strong></th><th><strong>Hauptsaison</strong></th></tr></thead>		<tbody>
+					<tr>
+									<td style="width: 33.3333333333%">Erwachsene</td>
+									<td style="width: 33.3333333333%">&nbsp; 5,00 €</td>
+									<td style="width: 33.3333333333%">&nbsp;&nbsp;7,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 33.3333333333%">Ermäßigt</td>
+									<td style="width: 33.3333333333%">&nbsp;&nbsp;4,00 €</td>
+									<td style="width: 33.3333333333%">&nbsp; 5,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 33.3333333333%">Elferkarte Erwachsene</td>
+									<td style="width: 33.3333333333%">50,00 €</td>
+									<td style="width: 33.3333333333%">70,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 33.3333333333%">Elferkarte ermäßigt</td>
+									<td style="width: 33.3333333333%">40,00 €</td>
+									<td style="width: 33.3333333333%">50,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 33.3333333333%">Gruppe (ab 10) pro Pers.</td>
+									<td style="width: 33.3333333333%">&nbsp; 4,50 €</td>
+									<td style="width: 33.3333333333%">&nbsp; 6,30 €</td>
+							</tr>
+					<tr>
+									<td style="width: 33.3333333333%">Gruppe ermäßigt (ab 10) pro Pers.</td>
+									<td style="width: 33.3333333333%">&nbsp; 3,60 €</td>
+									<td style="width: 33.3333333333%">&nbsp; 4,50 €</td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+
+    <div class="text-container text-eshBlau p-5 mb-5 bg-white ">
+        <p>Eintrittskarten für den öffentlichen Eislauf können vor Ort an der Eingangskasse der Eissporthalle Frankfurt käuflich erworben werden.</p>    </div>
+    <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/03f957ef8e-1674052524/02_eislaufen_aussenring_1060x660px.jpg" alt="Mann mit 2 Kindern auf dem Aussenring der Eissporthalle" title="" class="w-auto max-w-full mb-0" />
+
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        
+    <div class="text-container text-white p-5 my-0 bg-eshBlau ">
+        <p>Bitte beachten Sie Folgendes:</p>
+<ul>
+<li>Gleiche Preise beim öffentlichen Eislauf für aktive und passive Gäste.</li>
+<li>Für Schulklassen und Gruppen ab 10 Personen bitte den gesamten Eintrittspreis vorab einsammeln und an der Kasse als kompletten Betrag zahlen.</li>
+<li>Eine Voranmeldung für Gruppen und Schulklassen ist nicht möglich.</li>
+<li>Kinder unter 6 Jahren haben freien Eintritt, ebenso Geburtstagskinder bis 17 Jahre bei Vorlage des Lichtbildausweises.</li>
+<li>Ermäßigte Preise gelten für Kinder und Jugendliche von 6 bis 17 Jahren, Schülerinnen und Schüler, Auszubildende, Studierende sowie Teilnehmerinnen und Teilnehmer am Bundesfreiwilligendienst.</li>
+<li>Schwerbehinderte ab einem Grad der Behinderung von 50 % zahlen die Hälfte des jeweils gültigen Eintrittspreises.</li>
+<li>Inhaberinnen und Inhaber eines Frankfurt-Passes erhalten bei Vorlage 50 % Preisnachlass.</li>
+<li>Pro 10 Kinder und Jugendlichen haben Lehrkräfte oder Begleitpersonen von Schulklassen, Kitagruppen und von sonstigen Kinder- und Jugendgruppen freien Eintritt.</li>
+</ul>    </div>
+        </div>
+
+                </div>
+
+            <div id="Kitatickets" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-12  md:mb-20">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <h3><span class="h3" data-writer-mark="size_h_3">ANGEBOT FÜR SCHULKLASSEN UND KITAS</span></h3><p><span class="h4" data-writer-mark="size_h_4">Die Eissporthalle Frankfurt bietet Schulen und Kitas Eislaufspaß zu Sonderkonditionen.</span>&nbsp;</p>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 ">
+	<table class="tableElement w-full text-left ">
+		<thead><tr><th><strong>Zeitraum</strong></th><th><strong>Sonder­eintrittspreis</strong></th></tr></thead>		<tbody>
+					<tr>
+									<td style="width: 64.53%">September bis Anfang Herbstferien</td>
+									<td style="width: 35.47%">2,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 64.53%">Ende Herbstferien bis Ende November</td>
+									<td style="width: 35.47%">3,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 64.53%">Anfang Dezember bis Mitte März</td>
+									<td style="width: 35.47%">4,50 €</td>
+							</tr>
+					<tr>
+									<td style="width: 64.53%">Mitte März bis Anfang der Osterferien</td>
+									<td style="width: 35.47%">2,00 €</td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <p><span class="p" data-writer-mark="size_p">Nicht möglich sind: Vorreservierungen für Schulklassen und vorzeitiger Einlass.</span></p>    </div>
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        
+    <div class="text-container text-white p-5 my-0 bg-eshBlau ">
+        <p>Bitte beachten:</p>
+<ul>
+<li>Das Geld für den Schlittschuhverleih von Schulklassen und Kitagruppen bitten wir vorab einzusammeln und an der Verleihkasse als kompletten Betrag zu zahlen.</li>
+</ul>    </div>
+        </div>
+
+                </div>
+
+            <div id="schlittschuhverleih" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-white p-0 my-0  ">
+        <h2>SCHLITTSCHUHVERLEIH – LEIHEN UND LOS!</h2>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-12  md:mb-20">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <p><span class="h4" data-writer-mark="size_h_4">Hockeyshop Forster ist unser Leihschlittschuh-Ausstatter und steht mit Rat und Tat zur Seite.</span></p>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 ">
+	<table class="tableElement w-full text-left ">
+		<thead><tr><th><strong></strong></th><th><strong>Vor- & Nachsaison</strong></th><th><strong>Zwischen- & Hauptsaison</strong></th></tr></thead>		<tbody>
+					<tr>
+									<td style="width: 31.35%">Normalpreis je Paar</td>
+									<td style="width: 31.35%">5,00 €</td>
+									<td style="width: 31.35%">7,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 31.35%">Gruppen ab 10 Personen</td>
+									<td style="width: 31.35%">4,00 €</td>
+									<td style="width: 31.35%">5,00 €</td>
+							</tr>
+					<tr>
+									<td style="width: 31.35%">Schulklassen &amp; Kitas</td>
+									<td style="width: 31.35%">4,00 €</td>
+									<td style="width: 31.35%">5,00 €</td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+
+    <div class="text-container text-eshBlau p-5 mb-5 bg-white ">
+        <p>Keine Kartenzahlung möglich - Nur Barzahlung</p>    </div>
+
+    <div class="text-container text-white p-5 mb-5 bg-eshBlau ">
+        <h3><span class="h4" data-writer-mark="size_h_4">INFORMATION</span></h3><p>Beim Schlittschuh-Verleih erhältlich sind die Schuhgrößen 23 bis 50. Für die ganz Kleinen können im Shop Gleitschuhe käuflich erworben werden.</p>    </div>
+    <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/381ef1d59d-1674052616/02_eislaufen_schlittschuhe_1060x660px.jpg" alt="Foto von Schlittschuhen" title="" class="w-auto max-w-full mb-0" />
+
+        </div>
+
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-4 ">
+        
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <h2><span class="h3" data-writer-mark="size_h_3">HOCKEYSHOP FORSTER</span></h2>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 ">
+	<table class="tableElement w-full text-left table_no_border">
+				<tbody>
+					<tr>
+									<td style="width: 75%"><a href="tel:0049699414111">+49 (0)69 941 41 11</a><br><a class="arrow-left arrow-extern" href="mailto:&#105;&#x6e;&#102;&#111;&#64;&#104;&#x6f;&#99;&#107;&#x65;&#x79;&#115;&#x68;&#x6f;&#x70;&#x2d;&#x66;&#111;&#114;&#115;&#x74;&#101;&#x72;&#46;&#100;&#101;">info@hockeyshop-forster.de</a><br><a class="arrow-left arrow-extern" href="https://www.hockeyshop-forster.de">www.hockeyshop-forster.de</a>  </td>
+									<td style="width: 25%"><figure><img alt="Logo Hockeyshop forster" src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/a68566577f-1673424924/hockeyshop_forster_348x446.jpg"></figure></td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+<div class="my-0 pt-5
+ bg-white px-5">
+	<div class="hrElement"></div></div>
+
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <h3><span class="h4" data-writer-mark="size_h_4">Öffnungszeiten Verkaufsladen</span></h3>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 ">
+	<table class="tableElement w-full text-left table_no_border">
+				<tbody>
+					<tr>
+									<td style="width: 50%">Montag – Freitag</td>
+									<td style="width: 50%">12:00–20:00 Uhr*</td>
+							</tr>
+					<tr>
+									<td style="width: 50%">Sams-, Sonn- und Feiertag</td>
+									<td style="width: 50%">9:00–17:30 Uhr*&nbsp;</td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <p>* bei Heimspielen der Löwen Frankfurt nur bis 17:30 Uhr geöffnet.</p>    </div>
+<div class="my-0 
+ bg-white px-5">
+	<div class="hrElement"></div></div>
+
+    <div class="text-container text-eshBlau p-5 my-0 bg-white ">
+        <h3><span class="h4" data-writer-mark="size_h_4">Öffnungszeiten Verleih und Werkstatt</span></h3>    </div>
+<div class="text-container text-eshBlau my-0 bg-white px-5 ">
+	<table class="tableElement w-full text-left table_no_border">
+				<tbody>
+					<tr>
+									<td style="width: 50%">Durchgängig</td>
+									<td style="width: 50%">9:00–22:30 Uhr</td>
+							</tr>
+				</tbody>
+	</table>
+</div>
+
+
+<div class="mb-5  pb-5
+ bg-white px-5">
+	</div>
+
+    <div class="text-container text-white p-5 my-0 bg-eshBlau ">
+        <p>Bitte beachten:</p>
+<ul>
+<li>Zum Ausleihen der Schlittschuhe muss ein Pfand hinterlegt werden: gültiger Lichtbildausweis oder Führerschein oder Frankfurt-Pass in Verbindung mit einer RMV-Monatskarte oder 50 Euro pro Paar.</li>
+<li>Für Schulklassen und Gruppen ab 10 Personen bitte den gesamten Verleihpreis vorab einsammeln und an der Verleihkasse als kompletten Betrag zahlen.</li>
+<li>Keine Kartenzahlung möglich - Nur Barzahlung</li>
+</ul>    </div>
+        </div>
+
+                </div>
+
+            <div id="eislaufkurse" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+    <div class="text-container text-white p-0 my-0  ">
+        <h2>EISLAUFKURSE – Alle fangen mal klein an ...</h2>    </div>
+        </div>
+
+                </div>
+
+            <div id="" class="container max-w-9xl md:grid gap-5 grid-cols-1 md:grid-cols-12 px-3 3xl:px-0  mb-5">
+        
+        
+        <div class="mb-5 md:mb-0  col-span-12 md:col-span-8 ">
+        
+<a href="https://www.eislaufkurse-frankfurt.de" class="group arrow-link boxLinkContainer relative block   bg-white mb-5 bg-white" target="_blank" rel="noreferrer noopener" >
+    <div class="text-container text-eshBlau p-5  bg-white  !pb-12">
+        <p><span class="h4" data-writer-mark="size_h_4">Für Kinder und Erwachsene bieten unsere ansässigen Vereine immer mittwochs in der kleinen Halle Eislaufkurse an.</span></p><p>&nbsp;</p>    </div>
+    <div class="absolute bottom-5 left-5"><p class="arrow-extern arrow-left !underline hover:!no-underline  text-eshBlau font-medium"> www.eislaufkurse-frankfurt.de</p></div>
+</a>
+    <img src="https://www.eissporthalle-ffm.de/media/pages/eislaufen/e4d951d9cf-1674052560/02_eislaufen_eislaufkurse_1060x660px.jpg" alt="Mädchen auf dem Eis mit Pinguin" title="" class="w-auto max-w-full mb-0" />
+
+        </div>
+
+                </div>
+</main>
+
+<footer class="container max-w-9xl grid gap-5 grid-cols-1 md:grid-cols-12 mb-5 px-3 3xl:px-0 mt-24" aria-label="Fuss der Seite mit Logo, Quicklinks, Sitemap, Impressum, Datenschutz, Telefon und E-Mail ">
+  <div class="col-span-12 md:col-span-2"><img src="/assets/images/220706_ESH-FFM-Logo_0k.svg" class="w-[200px] xs:w-auto" alt="Logo Eissporthalle Frankfurt am Main" aria-label="Logo Eissporthalle Frankfurt am Main"></div>
+  <ul class="col-span-12 md:col-span-3 md:col-start-3 lg:col-span-2 lg:col-start-4 text-xl">
+    <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#saison+oeffungszeiten" class="block">Saison- & Öffnungszeiten</a></li>
+    <li><a href="https://www.eissporthalle-ffm.de/de/eislaufen#preise+tickets" class="block">Preise & Tickets</a></li>
+    <li><a href="https://www.eissporthalle-ffm.de/de/anfahrt-kontakt" class="block">Anfahrt & Kontakt</a></li>
+  </ul>
+  <ul class="col-span-12 md:col-span-2 text-xl">
+    <li><a href="https://www.eissporthalle-ffm.de/de/impressum" class="block">Impressum</a></li>
+    <li><a href="https://www.eissporthalle-ffm.de/de/datenschutz" class="block">Datenschutz</a></li>
+    <li><a href="https://www.eissporthalle-ffm.de/de/umsetzung" class="block">Umsetzung</a></li>
+    <li><a href="https://www.eissporthalle-ffm.de/de/barrierefreiheit" class="block">Barrierefreiheit</a></li>
+    <li><a href="https://www.eissporthalle-ffm.de/de/sitemap" class="block">Sitemap</a></li>
+  </ul>
+  <div class="col-span-12 md:col-span-3 text-xl">
+    <p><a href="tel:+496921239308" class="block underline">+49 (0)69 212 393 08</a></p>
+    <p class="text-sm">(während der Kassenzeiten)</p>
+    <p><a href="mailto:ffm.eissporthalle-info@stadt-frankfurt.de" class="block underline">E-Mail senden</a></p>
+  </div>
+  <div class="col-span-12 md:col-span-2 "><img src="/assets/images/Gruppe122.svg" class="w-[200px]"  alt="Logo Sportamt Frankfurt am Main" aria-label="Logo Sportamt Frankfurt am Main"></div>
+</footer>
+
+
+<script defer="defer" src="https://www.eissporthalle-ffm.de/assets/js/alpine.3.10.4.min.js"></script><script src="https://www.eissporthalle-ffm.de/assets/js/swiper-bundle.min.js"></script>
+<!-- Initialize Swiper -->
+<script>
+
+  const swiperCtrlAction = function (button, slider) {
+    //console.log(slider.autoplay.running);
+    if (!slider.autoplay.running) {
+      slider.autoplay.start();
+    } else {
+      slider.autoplay.stop();
+    }
+
+    var label = slider.autoplay.running ? "Animation stop" : "Animation start";
+    button.innerText = label;
+    button.setAttribute("aria-label", label);
+  };
+
+
+
+  var keyswiper = new Swiper(".keyvisual", {
+    loop: true,
+    slidesPerView: "auto",
+    spaceBetween: 20,
+    freeMode: true,
+    speed: 1500,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    loopFillGroupWithBlank: true,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    a11y: {
+      paginationBulletMessage: 'Gehe zu Slide {{index}}',
+    },
+
+  });
+
+
+  var keyvisualCtrl = document.querySelector(".js-keyvisualCtrl");
+  if (keyvisualCtrl) {
+    keyvisualCtrl.addEventListener("click", function () {
+      swiperCtrlAction(keyvisualCtrl, keyswiper);
+    });
+  }
+
+
+  /*
+    spaceBetween: 30,
+    slidesPerView: 'auto',
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  */
+
+  /*
+  var swiperMLP = new Swiper(".mySwiperLaufplaene", {
+    loop: true,
+    spaceBetween: 0,
+    freeMode: true,
+    speed: 1500,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    loopFillGroupWithBlank: true,
+    navigation: {
+      nextEl: "#swiper1-next",
+      prevEl: "#swiper1-prev",
+    },
+  });
+  */
+  const swiper = new Swiper(".swiperLaufplaene", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 0,
+    navigation: {
+      nextEl: ".forwardButton",
+      prevEl: ".backButton",
+    },
+    a11y: {
+      prevSlideMessage: 'Die vorherigen Slide-Elemente',
+      nextSlideMessage: 'Die nächsten Slide-Elemente',
+    },
+    on: {
+      activeIndexChange: function(swiper) {
+        document.querySelector(".js-time-period").innerHTML = laufplan[swiper.realIndex]["timeperiod"];
+        document.querySelector(".js-week").innerHTML = laufplan[swiper.realIndex]["week"];
+      },
+    },
+  });
+
+
+
+
+
+  const swiperVerein = new Swiper(".swiperVereine", {
+    loop: true,
+    slidesPerView: 1,
+    slidesPerGroup: 1,
+    spaceBetween: 20,
+    autoHeight: false,
+    speed: 1500,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".forwardButton",
+      prevEl: ".backButton",
+    },
+    a11y: {
+      prevSlideMessage: 'Die vorherigen Slide-Elemente',
+      nextSlideMessage: 'Die nächsten Slide-Elemente',
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 2,
+        slidesPerGroup: 2,
+      },
+      820: {
+        slidesPerView: 3,
+        slidesPerGroup: 3,
+      },
+    },
+  });
+
+
+  var vereinCtrl = document.querySelector(".js-vereinCtrl");
+  if (vereinCtrl) {
+    vereinCtrl.addEventListener("click", function () {
+      swiperCtrlAction(vereinCtrl, swiperVerein);
+    });
+  }
+
+
+  const swiperTermine = new Swiper(".swiperTermine", {
+    loop: false,
+    slidesPerView: 1,
+    slidesPerGroup: 1,
+    spaceBetween: 20,
+    autoHeight: false,
+    speed: 1500,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".termineforwardButton",
+      prevEl: ".terminebackButton",
+    },
+    a11y: {
+      prevSlideMessage: 'Die vorherigen Slide-Elemente',
+      nextSlideMessage: 'Die nächsten Slide-Elemente',
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 2,
+        slidesPerGroup: 2,
+      },
+      820: {
+        slidesPerView: 3,
+        slidesPerGroup: 3,
+      },
+    },
+  });
+
+  var termineCtrl = document.querySelector(".js-termineCtrl");
+  if (termineCtrl) {
+    termineCtrl.addEventListener("click", function () {
+      swiperCtrlAction(termineCtrl, swiperTermine);
+    });
+  }
+
+  var mySwiper = new Swiper(".mySwiper", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 20,
+    slidesPerGroup: 1,
+    autoHeight: false,
+    navigation: {
+      nextEl: ".forwardButton",
+      prevEl: ".backButton",
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 2,
+        slidesPerGroup: 2,
+      },
+      820: {
+        slidesPerView: 3,
+        slidesPerGroup: 3,
+      },
+    },
+  });
+</script>
+</body>
+
+</html>
