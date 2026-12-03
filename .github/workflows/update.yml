@@ -36,7 +36,21 @@ jobs:
         run: |
           mkdir -p site
           python eisflaechen.py --json site/schedule.json
-          cp index.html site/
+
+      - name: Web-App holen
+        uses: actions/checkout@v4
+        with:
+          repository: kirchnerm/hielos
+          path: hielos
+
+      # Die Web-App bettet den frischen Plan ein (sofort sichtbar, auch für Suchmaschinen).
+      # Klappt das nicht – etwa weil im Impressum etwas fehlt –, geht wenigstens der Plan online.
+      - name: Web-App bauen
+        run: |
+          if ! python hielos/web/build.py --schedule site/schedule.json --out site --strict; then
+            echo "::warning::Web-App nicht gebaut – veröffentlicht wird nur der Plan."
+            cp index.html site/
+          fi
 
       - name: Änderungen in die Historie übernehmen
         run: |
