@@ -54,6 +54,17 @@ def find_week_svgs(html):
         d0 = dt.datetime.strptime(a, "%d.%m.%Y").date()
         d1 = dt.datetime.strptime(b, "%d.%m.%Y").date()
         found[(d0, d1)] = urllib.parse.urljoin(PAGE, url)
+    # Seit Ende Dez. 2026: belegungsplan_kw53_2026_de.svg (ISO-Kalenderwoche)
+    pat_kw = (r'((?:https?://[^"\'\s)>]+)?/media/site/[^"\'\s)>]*?'
+              r'_kw(\d{1,2})_(\d{4})(?:_[a-z]{2})?\.svg)')
+    for url, kw, year in re.findall(pat_kw, html):
+        if url.rsplit("/", 1)[-1].endswith(("_en.svg", "_fr.svg")):
+            continue
+        try:
+            d0 = dt.date.fromisocalendar(int(year), int(kw), 1)
+        except ValueError:
+            continue
+        found.setdefault((d0, d0 + dt.timedelta(days=6)), urllib.parse.urljoin(PAGE, url))
     return sorted((k[0], k[1], v) for k, v in found.items())
 
 

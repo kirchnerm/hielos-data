@@ -77,6 +77,13 @@ class PageAndJson(unittest.TestCase):
                           dt.date(2026, 12, 14), dt.date(2026, 12, 21)])
         self.assertTrue(all(w[2].startswith("https://") and w[2].endswith(".svg") for w in weeks))
 
+    def test_find_week_svgs_kw_names(self):
+        # Seit Ende Dez. 2026 heißen die Pläne belegungsplan_kwNN_JJJJ_de.svg
+        weeks = ef.find_week_svgs((FIX / "eislaufen_kw.html").read_text(encoding="utf-8"))
+        self.assertEqual(weeks[0][:2], (dt.date(2026, 12, 28), dt.date(2027, 1, 3)))
+        self.assertEqual(len(weeks), 9)
+        self.assertTrue(all(w[2].endswith("_de.svg") for w in weeks))
+
     def test_build_json(self):
         weeks = [(s, s + dt.timedelta(days=6), "https://example.invalid/" + f, load(s))
                  for s, f in WEEKS.items()]
