@@ -4,11 +4,17 @@ on:
   schedule:
     - cron: "17 */6 * * *"   # alle 6 Stunden (UTC)
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "Warnung testen (Prüfung schlägt absichtlich fehl)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -60,6 +66,8 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add schedule.json
             git commit -m "Plan aktualisiert"
+            # Ein paralleler Lauf (Push + Zeitplan) kann schon committet haben
+            git pull --rebase -X theirs origin main
             git push
           else
             echo "Plan unverändert."
@@ -71,3 +79,40 @@ jobs:
 
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      # Auch wenn das Auslesen klappt: Die Halle könnte keine neuen Wochen mehr einstellen.
+      - name: Reicht der Plan bis übermorgen?
+        run: python tools/coverage.py site/schedule.json --days ${{ inputs.probe && 999 || 2 }}
+
+      # Benachrichtigung: ein offenes Issue (Mail/GitHub-App an alle, die das Repo beobachten).
+      # Nur eins zur Zeit; der nächste erfolgreiche Lauf schließt es wieder.
+      - name: Warnung melden
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open=$(gh issue list --label plan-fehlt --state open --json number --jq '.[0].number')
+          if [ -z "$open" ]; then
+            gh label create plan-fehlt --color d73a4a --description "Plan konnte nicht geladen werden" 2>/dev/null || true
+            gh issue create --label plan-fehlt --assignee "${{ github.repository_owner }}" \
+              --title "Eis gude: Plan kann nicht geladen werden" \
+              --body "Der Lauf ist fehlgeschlagen: $RUN
+
+          Online bleibt der letzte gültige Plan. Reicht er nicht mehr bis heute, zeigen App und Web „Kein Plan.“
+          Dieses Issue schließt sich von selbst, sobald ein Lauf wieder klappt."
+          else
+            echo "Issue #$open ist schon offen."
+          fi
+
+      - name: Entwarnung
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for n in $(gh issue list --label plan-fehlt --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Plan wird wieder geladen: $RUN"
+          done

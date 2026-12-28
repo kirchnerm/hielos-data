@@ -10,6 +10,9 @@ Liest die Wochenpläne (SVG) der Eissporthalle Frankfurt
   [hielos](https://github.com/kirchnerm/hielos) und baut sie bei jedem Lauf mit dem frischen Plan.
   Nach Änderungen an der Web-App: Action von Hand starten (`gh workflow run update.yml -R kirchnerm/hielos-data`).
   Schlägt der Bau fehl, geht nur der Plan online (mit `index.html` aus diesem Repo).
+- **Warnung:** Schlägt ein Lauf fehl oder reicht der Plan nicht bis übermorgen (`tools/coverage.py`),
+  öffnet die Action ein Issue mit dem Label `plan-fehlt` (zugewiesen an den Repo-Besitzer → Mail/GitHub-App).
+  Der nächste erfolgreiche Lauf schließt es.
 - **Historie:** `schedule.json` im Repo (wird nur bei inhaltlichen Änderungen committet)
 
 ## Lokal
