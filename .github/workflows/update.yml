@@ -43,17 +43,21 @@ jobs:
           mkdir -p site
           python eisflaechen.py --json site/schedule.json
 
+      # hielos ist privat: Lesen nur mit dem Token HIELOS_TOKEN (fine-grained, nur hielos, Contents: Read).
+      # Fehlt es oder ist es abgelaufen, geht wie beim fehlgeschlagenen Bau wenigstens der Plan online.
       - name: Web-App holen
+        continue-on-error: true
         uses: actions/checkout@v4
         with:
           repository: kirchnerm/hielos
           path: hielos
+          token: ${{ secrets.HIELOS_TOKEN || github.token }}
 
       # Die Web-App bettet den frischen Plan ein (sofort sichtbar, auch für Suchmaschinen).
       # Klappt das nicht – etwa weil im Impressum etwas fehlt –, geht wenigstens der Plan online.
       - name: Web-App bauen
         run: |
-          if ! python hielos/web/build.py --schedule site/schedule.json --out site --strict; then
+          if [ ! -f hielos/web/build.py ] || ! python hielos/web/build.py --schedule site/schedule.json --out site --strict; then
             echo "::warning::Web-App nicht gebaut – veröffentlicht wird nur der Plan."
             cp index.html site/
           fi
