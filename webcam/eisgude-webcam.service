@@ -1,0 +1,21 @@
+[Unit]
+Description=Eis gude – Webcam-Bilder der Eissporthalle sammeln
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=eisgude-webcam
+Group=eisgude-webcam
+StateDirectory=eisgude-webcam
+StateDirectoryMode=0750
+# Dateien 0640, Ordner 0750: lesbar für die Gruppe eisgude-webcam (rsync zum Mac), sonst für niemanden.
+UMask=0027
+ExecStart=/usr/bin/python3 /usr/local/lib/eisgude-webcam/sammeln.py --out /var/lib/eisgude-webcam
+TimeoutStartSec=150
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/eisgude-webcam
